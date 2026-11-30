@@ -1,7 +1,6 @@
 :root {
-  /* Edit these settings to change the page colors and background image. */
-  --page: #f5f8f2; /* Page background color */
-  --page-image: none; /* Example image: url("background.jpg") */
+  --page: #f5f8f2; 
+  --page-image: none; 
   --green: #176f43;
   --dark-green: #124e34;
   --ink: #193328;
